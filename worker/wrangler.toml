@@ -1,0 +1,20 @@
+name = "shorty-worker"
+main = "index.js"
+compatibility_date = "2024-01-01"
+
+# KV Namespace binding
+[[kv_namespaces]]
+binding = "LINKS_KV"
+id = "kv_namespaces_id_here"
+preview_id = "kv_namespaces_id_here"
+
+# Environment variables for redirect-only worker
+[env.production.vars]
+HOME_URL = "your_nextjs_app_url"
+
+[[env.production.kv_namespaces]]
+binding = "LINKS_KV"
+id = "kv_namespaces_id_here"
+
+[env.development.vars]
+HOME_URL = "http://localhost:3000"

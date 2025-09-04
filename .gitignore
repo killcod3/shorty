@@ -1,0 +1,135 @@
+# .gitignore for the entire project
+
+# Dependencies
+node_modules/
+*/node_modules/
+vendor/
+pnpm-lock.yaml
+yarn.lock
+
+# Environment files - sensitive configuration
+.env
+.env.*
+!.env.example
+!.env.local.example
+*.env
+env.local
+env.production
+env.development
+
+# Build outputs and distribution
+/frontend/out/
+/frontend/.next/
+/frontend/dist/
+/frontend/build/
+/frontend/.vercel/
+/worker/dist/
+*.tgz
+*.tar.gz
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+.pnpm-debug.log*
+
+# Runtime and process files
+pids
+*.pid
+*.seed
+*.pid.lock
+.npm
+.node_repl_history
+
+# Test coverage
+coverage/
+*.lcov
+.nyc_output
+.coverage/
+
+# Cache directories
+.cache/
+.parcel-cache/
+.eslintcache
+.stylelintcache
+*.tsbuildinfo
+.turbo/
+
+# IDE and editor files
+.vscode/
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+.idea/
+*.swp
+*.swo
+*~
+*.sublime-project
+*.sublime-workspace
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.backup
+*~
+
+# Go specific (in case backend is restored)
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+go.work
+go.work.sum
+
+# Cloudflare Worker specific
+worker/.wrangler/
+.wrangler/
+*/.wrangler/
+
+# Deployment and hosting
+.vercel/
+*/.vercel/
+.netlify/
+.firebase/
+
+# Database files
+*.sqlite
+*.sqlite3
+*.db
+
+# Security and secrets
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
+secrets/
+private/
+
+# Local development
+.local/
+local/
+*.local
+
+# Documentation build
+docs/_build/
+site/

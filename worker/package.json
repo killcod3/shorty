@@ -1,0 +1,17 @@
+{
+  "name": "shorty-worker",
+  "version": "1.0.0",
+  "description": "Cloudflare Worker for Shorty URL shortener - handles routing and edge redirects",
+  "main": "index.js",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "tail": "wrangler tail"
+  },
+  "keywords": ["cloudflare", "worker", "url-shortener", "edge", "redirect"],
+  "author": "Your Name",
+  "license": "MIT",
+  "devDependencies": {
+    "wrangler": "^3.0.0"
+  }
+}
