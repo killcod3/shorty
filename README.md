@@ -4,8 +4,8 @@ A high-performance, enterprise-grade URL shortening service built for speed, sec
 
 ## Production Demo
 
-**Live Demo:** [https://shorty.killcod3.com](https://shorty.killcod3.com)  
-**Redirect Domain:** [https://go-shorty.killcod3.com](https://go-shorty.killcod3.com)
+**Live Demo:** TAKEN DOWN DUE TO MISUSE  
+**Redirect Domain:** TAKEN DOWN DUE TO MISUSE
 
 *Note: Demo version retains shortened URLs for 7 days*
 
